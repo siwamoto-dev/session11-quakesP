@@ -371,7 +371,7 @@ jobs:
 
     if: >-
       github.ref == 'refs/heads/main' &&
-      github.event.repository.name == 'session11-quakes' &&
+      github.event.repository.name == 'session11-quakesP' &&
       inputs.publish_pages &&
       inputs.confirm_dedicated_repo
 
@@ -442,7 +442,7 @@ jobs:
 
     if: >-
       github.ref == 'refs/heads/main' &&
-      github.event.repository.name == 'session11-quakes' &&
+      github.event.repository.name == 'session11-quakesP' &&
       inputs.publish_pages &&
       inputs.confirm_dedicated_repo
 
